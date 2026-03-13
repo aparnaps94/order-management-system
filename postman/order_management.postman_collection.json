@@ -1,0 +1,1002 @@
+{
+  "info": {
+    "_postman_id": "fbe15715-86ee-4a3c-9773-9fc5839d7ffb",
+    "name": "order_management",
+    "description": "### Welcome to Postman! This is your first collection.\n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests  \n• Test your API in real-world scenarios  \n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52431139",
+    "_collection_link": "https://go.postman.co/collection/52431139-fbe15715-86ee-4a3c-9773-9fc5839d7ffb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "create manufacturers",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Lenovo\",\r\n  \"email\": \"lenovo@company.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "add"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create manufacturers",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Lenovo\",\r\n  \"email\": \"lenovo@company.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/add",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "add"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "87"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"57-VX+wzQIuJaMIr0TXDrNpQRFcuiU\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 18:24:23 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"name\": \"Lenovo\",\n    \"email\": \"lenovo@company.com\",\n    \"_id\": \"69b45657f22297501e4d3f12\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "create customer",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"aparna\",\r\n  \"email\": \"aparna@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/customer/createCustomer",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "customer",
+            "createCustomer"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create customer",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"aparna\",\r\n  \"email\": \"aparna@gmail.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/customer/createCustomer",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "customer",
+                "createCustomer"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "85"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"55-d59jUlv5Q4JR29RGg5KfmwAkVOA\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 18:38:06 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"name\": \"aparna\",\n    \"email\": \"aparna@gmail.com\",\n    \"_id\": \"69b4598e5bc703c4ce9c6f70\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "create Seller",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"flipkart\",\r\n  \"email\": \"flipkart@seller.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/seller/createSeller",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "seller",
+            "createSeller"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create Seller",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"flipkart\",\r\n  \"email\": \"flipkart@seller.com\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/seller/createSeller",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "seller",
+                "createSeller"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "90"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"5a-469IJuTZyKiSegYrRHW2XU3HCTk\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 18:39:32 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"name\": \"flipkart\",\n    \"email\": \"flipkart@seller.com\",\n    \"_id\": \"69b459e45bc703c4ce9c6f74\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "Add Product API (REQUIREMENT  1)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Laptop\",\r\n  \"price\": 55000,\r\n  \"manufacturer\": \"69b45657f22297501e4d3f12\",\r\n  \"seller\": \"69b459e45bc703c4ce9c6f74\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products/add",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "products",
+            "add"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Add Product API",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Laptop\",\r\n  \"price\": 55000,\r\n  \"manufacturer\": \"69b45657f22297501e4d3f12\",\r\n  \"seller\": \"69b459e45bc703c4ce9c6f74\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/products/add",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "products",
+                "add"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "247"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"f7-M3BIjfqKrR9vLd8Cqdqlq3RWbuE\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 18:42:19 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"name\": \"Laptop\",\n    \"price\": 55000,\n    \"manufacturer\": \"69b45657f22297501e4d3f12\",\n    \"seller\": \"69b459e45bc703c4ce9c6f74\",\n    \"status\": \"instock\",\n    \"_id\": \"69b45a8b5bc703c4ce9c6f76\",\n    \"createdAt\": \"2026-03-13T18:42:19.336Z\",\n    \"updatedAt\": \"2026-03-13T18:42:19.336Z\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "Change Product Status API (REQUIREMENT 2)",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"status\": \"faulty\",\r\n  \"updatedByType\": \"seller\",\r\n  \"updatedById\": \"69b459e45bc703c4ce9c6f74\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products/status/69b45a8b5bc703c4ce9c6f76",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "products",
+            "status",
+            "69b45a8b5bc703c4ce9c6f76"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Change Product Status API (REQUIREMENT 2)",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"status\": \"faulty\",\r\n  \"updatedByType\": \"seller\",\r\n  \"updatedById\": \"69b459e45bc703c4ce9c6f74\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/products/status/69b45a8b5bc703c4ce9c6f76",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "products",
+                "status",
+                "69b45a8b5bc703c4ce9c6f76"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "312"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"138-cVEXnh4pSCrZ/LmwxBb1uo1I3Og\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 18:53:07 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"_id\": \"69b45a8b5bc703c4ce9c6f76\",\n    \"name\": \"Laptop\",\n    \"price\": 55000,\n    \"manufacturer\": \"69b45657f22297501e4d3f12\",\n    \"seller\": \"69b459e45bc703c4ce9c6f74\",\n    \"status\": \"faulty\",\n    \"createdAt\": \"2026-03-13T18:42:19.336Z\",\n    \"updatedAt\": \"2026-03-13T18:53:07.679Z\",\n    \"__v\": 0,\n    \"lastUpdatedBy\": \"seller\",\n    \"updatedById\": \"69b459e45bc703c4ce9c6f74\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "create order",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"product\": \"69b45efa5bc703c4ce9c6f7e\",\r\n  \"customer\": \"69b4598e5bc703c4ce9c6f70\",\r\n  \"seller\": \"69b459e45bc703c4ce9c6f74\",\r\n  \"manufacturer\": \"69b45ec05bc703c4ce9c6f7c\",\r\n  \"quantity\": 2,\r\n  \"totalPrice\": 110000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/orders/createOrder",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "orders",
+            "createOrder"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "create order",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"product\": \"69b45efa5bc703c4ce9c6f7e\",\r\n  \"customer\": \"69b4598e5bc703c4ce9c6f70\",\r\n  \"seller\": \"69b459e45bc703c4ce9c6f74\",\r\n  \"manufacturer\": \"69b45ec05bc703c4ce9c6f7c\",\r\n  \"quantity\": 2,\r\n  \"totalPrice\": 110000\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/orders/createOrder",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "orders",
+                "createOrder"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "306"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"132-GF20qTfbveB50J1zGj4jOjAtGCA\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 19:49:46 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"product\": \"69b45efa5bc703c4ce9c6f7e\",\n    \"customer\": \"69b4598e5bc703c4ce9c6f70\",\n    \"seller\": \"69b459e45bc703c4ce9c6f74\",\n    \"manufacturer\": \"69b45ec05bc703c4ce9c6f7c\",\n    \"quantity\": 2,\n    \"totalPrice\": 110000,\n    \"_id\": \"69b46a5aea189cc0adabfedb\",\n    \"createdAt\": \"2026-03-13T19:49:46.600Z\",\n    \"updatedAt\": \"2026-03-13T19:49:46.600Z\",\n    \"__v\": 0\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Faulty Products (Requirement 3)",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/products/faulty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "products",
+            "faulty"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get Faulty Products (Requirement 3)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/products/faulty",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "products",
+                "faulty"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "439"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"1b7-nUQwXVF2pWFNHWDscKwIy+p7idM\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 19:51:43 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": \"69b45a8b5bc703c4ce9c6f76\",\n        \"name\": \"Laptop\",\n        \"price\": 55000,\n        \"manufacturer\": {\n            \"_id\": \"69b45657f22297501e4d3f12\",\n            \"name\": \"Lenovo\",\n            \"email\": \"lenovo@company.com\",\n            \"__v\": 0\n        },\n        \"seller\": {\n            \"_id\": \"69b459e45bc703c4ce9c6f74\",\n            \"name\": \"flipkart\",\n            \"email\": \"flipkart@seller.com\",\n            \"__v\": 0\n        },\n        \"status\": \"faulty\",\n        \"createdAt\": \"2026-03-13T18:42:19.336Z\",\n        \"updatedAt\": \"2026-03-13T18:53:07.679Z\",\n        \"__v\": 0,\n        \"lastUpdatedBy\": \"seller\",\n        \"updatedById\": \"69b459e45bc703c4ce9c6f74\"\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "Get All Orders with Details (Requirement 4)",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}\r\n"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/orders?page=1&limit=3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "orders"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "limit",
+              "value": "3"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get All Orders with Details (Requirement 4)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{}\r\n"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/orders?page=1&limit=3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "orders"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "limit",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1482"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"5ca-KMqqcnMQjKx6/vl1/wFFh77v4lA\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 19:59:01 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": \"69b468364a3869a117c43dde\",\n        \"product\": {\n            \"_id\": \"69b45efa5bc703c4ce9c6f7e\",\n            \"name\": \"phone\",\n            \"price\": 55000,\n            \"manufacturer\": \"69b45ec05bc703c4ce9c6f7c\",\n            \"seller\": \"69b459e45bc703c4ce9c6f74\",\n            \"status\": \"instock\",\n            \"createdAt\": \"2026-03-13T19:01:14.909Z\",\n            \"updatedAt\": \"2026-03-13T19:01:14.909Z\",\n            \"__v\": 0\n        },\n        \"customer\": {\n            \"_id\": \"69b4598e5bc703c4ce9c6f70\",\n            \"name\": \"aparna\",\n            \"email\": \"aparna@gmail.com\",\n            \"__v\": 0\n        },\n        \"seller\": {\n            \"_id\": \"69b459e45bc703c4ce9c6f74\",\n            \"name\": \"flipkart\",\n            \"email\": \"flipkart@seller.com\",\n            \"__v\": 0\n        },\n        \"manufacturer\": {\n            \"_id\": \"69b45ec05bc703c4ce9c6f7c\",\n            \"name\": \"Apple\",\n            \"email\": \"Applw@company.com\",\n            \"__v\": 0\n        },\n        \"quantity\": 2,\n        \"totalPrice\": 110000,\n        \"createdAt\": \"2026-03-13T19:40:38.356Z\",\n        \"updatedAt\": \"2026-03-13T19:40:38.356Z\",\n        \"__v\": 0\n    },\n    {\n        \"_id\": \"69b46a98ea189cc0adabfedd\",\n        \"product\": {\n            \"_id\": \"69b45a8b5bc703c4ce9c6f76\",\n            \"name\": \"Laptop\",\n            \"price\": 55000,\n            \"manufacturer\": \"69b45657f22297501e4d3f12\",\n            \"seller\": \"69b459e45bc703c4ce9c6f74\",\n            \"status\": \"faulty\",\n            \"createdAt\": \"2026-03-13T18:42:19.336Z\",\n            \"updatedAt\": \"2026-03-13T18:53:07.679Z\",\n            \"__v\": 0,\n            \"lastUpdatedBy\": \"seller\",\n            \"updatedById\": \"69b459e45bc703c4ce9c6f74\"\n        },\n        \"customer\": {\n            \"_id\": \"69b459805bc703c4ce9c6f6e\",\n            \"name\": \"Rahul\",\n            \"email\": \"rahul@gmail.com\",\n            \"__v\": 0\n        },\n        \"seller\": {\n            \"_id\": \"69b459e45bc703c4ce9c6f74\",\n            \"name\": \"flipkart\",\n            \"email\": \"flipkart@seller.com\",\n            \"__v\": 0\n        },\n        \"manufacturer\": {\n            \"_id\": \"69b45ec05bc703c4ce9c6f7c\",\n            \"name\": \"Apple\",\n            \"email\": \"Applw@company.com\",\n            \"__v\": 0\n        },\n        \"quantity\": 1,\n        \"totalPrice\": 55000,\n        \"createdAt\": \"2026-03-13T19:50:48.133Z\",\n        \"updatedAt\": \"2026-03-13T19:50:48.133Z\",\n        \"__v\": 0\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "Most Ordered Products (Requirement 5)",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/orders/most-ordered",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "orders",
+            "most-ordered"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Most Ordered Products (Requirement 5)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/orders/most-ordered",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "orders",
+                "most-ordered"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "687"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"2af-NR2aKTWjQ5XqNy/qMzq5J6ln7tk\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 20:02:24 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": \"69b45efa5bc703c4ce9c6f7e\",\n        \"totalOrders\": 2,\n        \"product\": [\n            {\n                \"_id\": \"69b45efa5bc703c4ce9c6f7e\",\n                \"name\": \"phone\",\n                \"price\": 55000,\n                \"manufacturer\": \"69b45ec05bc703c4ce9c6f7c\",\n                \"seller\": \"69b459e45bc703c4ce9c6f74\",\n                \"status\": \"instock\",\n                \"createdAt\": \"2026-03-13T19:01:14.909Z\",\n                \"updatedAt\": \"2026-03-13T19:01:14.909Z\",\n                \"__v\": 0\n            }\n        ]\n    },\n    {\n        \"_id\": \"69b45a8b5bc703c4ce9c6f76\",\n        \"totalOrders\": 1,\n        \"product\": [\n            {\n                \"_id\": \"69b45a8b5bc703c4ce9c6f76\",\n                \"name\": \"Laptop\",\n                \"price\": 55000,\n                \"manufacturer\": \"69b45657f22297501e4d3f12\",\n                \"seller\": \"69b459e45bc703c4ce9c6f74\",\n                \"status\": \"faulty\",\n                \"createdAt\": \"2026-03-13T18:42:19.336Z\",\n                \"updatedAt\": \"2026-03-13T18:53:07.679Z\",\n                \"__v\": 0,\n                \"lastUpdatedBy\": \"seller\",\n                \"updatedById\": \"69b459e45bc703c4ce9c6f74\"\n            }\n        ]\n    }\n]"
+        }
+      ]
+    },
+    {
+      "name": "Monthly Orders & Revenue (Requirement 6)",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/orders/monthly-report",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "orders",
+            "monthly-report"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Monthly Orders & Revenue (Requirement 6)",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/orders/monthly-report",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "orders",
+                "monthly-report"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "66"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"42-M4fwih9k5T70ljBcGnGcsPANJX8\""
+            },
+            {
+              "key": "Date",
+              "value": "Fri, 13 Mar 2026 20:09:32 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "[\n    {\n        \"_id\": {\n            \"month\": 3,\n            \"year\": 2026\n        },\n        \"totalOrders\": 2,\n        \"revenue\": 165000\n    }\n]"
+        }
+      ]
+    }
+  ]
+}
